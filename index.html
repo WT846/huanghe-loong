@@ -22,7 +22,7 @@
     <meta property="og:image" content="assets/cover.webp" />
     <meta name="twitter:card" content="summary_large_image" />
     <title>黄河有龙 · 五城寻龙手记</title>
-    <link rel="stylesheet" href="style.css?v=25" />
+    <link rel="stylesheet" href="style.css?v=26" />
     <script defer src="assets/city-art.js?v=19"></script>
     <script defer src="assets/relics.js?v=19"></script>
     <script defer src="data.js?v=19"></script>
@@ -71,5 +71,14 @@
       <div id="dialogContent"></div>
     </dialog>
     <div id="notice" role="status" aria-live="polite"></div>
+    <script>
+      // 首屏之后再把山水底纹挂上，避免大图拖慢首屏
+      addEventListener("DOMContentLoaded", function () {
+        setTimeout(function () {
+          var l = document.querySelector(".landscape");
+          if (l) l.classList.add("ready");
+        }, 400);
+      });
+    </script>
   </body>
 </html>
