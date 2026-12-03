@@ -61,6 +61,12 @@ button:disabled {
   position: fixed;
   inset: 0;
   pointer-events: none;
+  background: radial-gradient(ellipse at 44% 40%, #24473e, #123330 70%);
+  opacity: 0;
+  transition: opacity 1.1s ease;
+}
+/* 山水底纹较大（约 300KB），等首屏渲染完成后再淡入，不占关键路径 */
+.landscape.ready {
   background: url(assets/landscape.svg) center/cover;
   opacity: 0.32;
 }
@@ -1259,7 +1265,7 @@ dialog .seallist:before {
   .pagefoot #footTitle {
     font-size: 12px;
   }
-  .landscape {
+  .landscape.ready {
     opacity: 0.18;
   }
   .inside {
