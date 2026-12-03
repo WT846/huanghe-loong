@@ -235,6 +235,40 @@ nav,
   height: 100%;
   position: relative;
 }
+/* 脚本尚未执行完时的占位，避免首屏是一片空白 */
+.booting {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 0 14%;
+  text-align: center;
+  font: 14px/1.8 var(--serif);
+  letter-spacing: 0.32em;
+  color: #8b7b52;
+}
+.booting:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 56%;
+  width: 46px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b3a276, transparent);
+  animation: boot-sweep 1.6s ease-in-out infinite;
+  transform: translateX(-50%);
+}
+@keyframes boot-sweep {
+  0%,
+  100% {
+    opacity: 0.25;
+    width: 32px;
+  }
+  50% {
+    opacity: 0.9;
+    width: 64px;
+  }
+}
 .cover {
   height: 100%;
   display: flex;
