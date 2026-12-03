@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#102e2d" />
+    <meta
+      name="description"
+      content="循黄河访五城，在十四页互动手记中收集河南龙文化印记，制作你的双语 Loong 文化名片。"
+    />
+    <link rel="preload" as="image" href="assets/profile-dragon.webp">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="黄河有龙 · 五城寻龙手记" />
+    <meta
+      property="og:description"
+      content="循黄河访五城，在十四页互动手记中收集河南龙文化印记，制作你的双语 Loong 文化名片。"
+    />
+    <meta property="og:image" content="assets/cover.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>黄河有龙 · 五城寻龙手记</title>
+    <link rel="stylesheet" href="style.css?v=24" />
+    <script defer src="assets/city-art.js?v=19"></script>
+    <script defer src="assets/relics.js?v=19"></script>
+    <script defer src="data.js?v=19"></script>
+    <script defer src="river-scene.js?v=24"></script>
+    <link rel="stylesheet" href="kaifeng.css" />
+    <link rel="stylesheet" href="foundry.css" />
+    <script defer src="foundry.js"></script>
+    <script defer src="kaifeng.js"></script>
+    <link rel="stylesheet" href="culture.css?v=20" />
+    <script defer src="culture.js?v=20"></script>
+    <link rel="stylesheet" href="luoyang.css?v=20"><script defer src="luoyang.js?v=20"></script><script defer src="journal-audio.js?v=25"></script><script defer src="app.js?v=26"></script>
+    <script defer src="english-games.js?v=19"></script>
+    <script defer src="english.js?v=21"></script>
+  </head>
+  <body>
+    <div class="landscape" aria-hidden="true"></div>
+    <header class="mast">
+      <div class="brand">
+        <span class="brandmark" aria-hidden="true">河<br />洛</span
+        ><span>黄河有龙</span><i></i><small>中原文化手记</small>
+      </div>
+      <nav aria-label="体验工具">
+        <button id="languageBtn" class="tool" aria-label="Show English guide">EN</button><button id="audioBtn"></button><button id="guideBtn"></button
+        ><button id="sealsBtn" class="mobileOnly"></button>
+      </nav>
+    </header>
+    <main class="desk">
+      <div class="book">
+        <div class="sheet" id="sheet">
+          <div class="frame" aria-hidden="true"></div>
+          <div id="page"></div>
+        </div>
+        <div class="pagefoot">
+          <span id="footTitle"></span>
+          <div id="ticks" aria-hidden="true"></div>
+          <span id="pageNo"></span>
+        </div>
+      </div>
+      <aside class="cabinet" id="cabinet" aria-label="五城印记"></aside>
+    </main>
+    <dialog id="dialog">
+      <div class="dialoghead">
+        <span class="mini">黄河有龙・寻龙手记</span
+        ><button id="closeDialog" aria-label="关闭"></button>
+      </div>
+      <div id="dialogContent"></div>
+    </dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+  </body>
+</html>
